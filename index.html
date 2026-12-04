@@ -14,14 +14,28 @@
 <body>
     <header>
         <a href="index.html">La Trastienda</a>
-        <button type="button" aria-label="Buscar">🔍</button>
-        <button type="button" aria-label="Abrir menú">☰</button>
+        <button type="button" aria-label="Buscar">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+            </svg>
+        </button>
+        <button type="button" aria-label="Abrir menú">
+            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="6" x2="20" y2="6"></line>
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+        </button>
     </header>
     <main>
         <h1>Novela negra y thriller</h1>
         <section>
             <h2>Novedades</h2>
             <article class="card">
+                <img class="card-cover" src="images/la_paciente_silenciosa.jpg" alt="Portada de La paciente silenciosa">
                 <h3><a href="detalle.html">La paciente silenciosa</a></h3>
                 <span class="badge">Novedad</span>
                 <p>Alex Michaelides</p>
@@ -31,6 +45,8 @@
         <section>
             <h2>Recomendados</h2>
             <article class="card">
+                <img class="card-cover" src="images/el_silencio_de_la_ciudad_blanca.jpg"
+                    alt="Portada de El silencio de la ciudad blanca">
                 <h3><a href="detalle.html">El silencio de la ciudad blanca</a></h3>
                 <span class="badge"></span>
                 <p>Eva García Sáenz de Urturi</p>
