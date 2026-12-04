@@ -52,6 +52,11 @@
     --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
     --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
     --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+
+    --z-sticky: 20;
+    --z-overlay: 40;
+    --z-modal: 50;
+    --bg-backdrop: rgb(15 23 42 / 0.55);
 }
 
 img,
@@ -82,6 +87,11 @@ body {
 }
 
 header {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: var(--z-sticky);
+    border-block-end: 1px solid var(--border-subtle);
+    background-color: var(--bg-surface);
     background-color: var(--bg-card);
     color: var(--text-main);
 }
@@ -122,6 +132,15 @@ nav {
     }
 }
 
+nav[aria-label="Secciones de la app"] {
+    position: fixed;
+    inset-block-end: 0;
+    inset-inline: 0;
+    max-width: 393px;
+    margin-inline: auto;
+    z-index: var(--z-sticky);
+}
+
 .card {
     background-color: var(--bg-card);
     color: var(--text-main);
@@ -131,6 +150,8 @@ nav {
     margin-block-end: 1rem;
     overflow: hidden;
     box-shadow: var(--shadow-sm);
+    position: relative;
+    isolation: isolate;
 
     h3 {
         color: var(--text-main);
@@ -163,6 +184,13 @@ nav {
             background-color: var(--brand-hover);
         }
     }
+}
+
+.card .badge {
+    position: absolute;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 1;
 }
 
 .card:hover {
@@ -225,6 +253,7 @@ main h1 {
 
 main {
     min-height: 100dvh;
+    padding-block-end: 5rem;
 }
 
 article.card {
@@ -264,4 +293,37 @@ article.card {
 
 p {
     max-width: 65ch;
+}
+
+.drawer {
+    position: fixed;
+    inset-block: 0;
+    inset-inline-start: 0;
+    inset-inline-end: auto;
+    margin: 0;
+    width: min(75vw, 295px);
+    height: 100dvh;
+    padding: 1.5rem;
+    border: 0;
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    box-shadow: var(--shadow-lg);
+
+    &::backdrop {
+        background-color: var(--bg-backdrop);
+    }
+}
+
+.modal {
+    max-width: min(90vw, 350px);
+    padding: 1.5rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    box-shadow: var(--shadow-lg);
+
+    &::backdrop {
+        background-color: var(--bg-backdrop);
+    }
 }
