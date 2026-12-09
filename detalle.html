@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <title>Detalle</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" aria-label="Volver al inicio">←</a>
+    </header>
+    <main class="book-detail">
+        <div class="book-cover-wrap">
+            <img class="card-cover" src="images/la_paciente_silenciosa.jpg" alt="Portada de La paciente silenciosa">
+            <span class="badge badge--featured">Más vendido</span>
+        </div>
+        <h1>La paciente silenciosa</h1>
+        <p class="book-author">Alex Michaelides</p>
+        <p class="book-price">19,90 €</p>
+        <button type="button" class="btn-primary" commandfor="modal-cesta" command="show-modal">
+            Añadir a la cesta
+        </button>
+
+        <section class="book-synopsis">
+            <h2>Sinopsis</h2>
+            <p>Alicia Berenson tenía una vida aparentemente perfecta: era una pintora famosa que vivía en una casa
+                codiciada en uno de los barrios más deseables de Londres, y su marido era un fotógrafo de moda. Una
+                noche, su marido regresó tarde a casa y Alicia le disparó cinco veces en la cara. Desde entonces no ha
+                pronunciado ni una palabra.</p>
+        </section>
+
+        <section>
+            <h2>Ficha técnica</h2>
+            <ul class="book-specs">
+                <li>ISBN: 978-84-9139-339-9</li>
+                <li>Páginas: 400</li>
+                <li>Editorial: Alba Editorial</li>
+                <li>Encuadernación: Tapa blanda</li>
+            </ul>
+        </section>
+    </main>
+
+    <dialog id="modal-cesta" class="modal" aria-labelledby="titulo-modal-cesta">
+        <h2 id="titulo-modal-cesta">Añadido a tu cesta</h2>
+        <p>El libro se ha guardado en tu cesta. ¿Qué quieres hacer ahora?</p>
+        <a href="carrito.html">Ir a la cesta</a>
+        <form method="dialog">
+            <button type="submit">Seguir comprando</button>
+        </form>
+    </dialog>
+</body>
+
+</html>

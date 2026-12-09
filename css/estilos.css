@@ -91,7 +91,6 @@ header {
     inset-block-start: 0;
     z-index: var(--z-sticky);
     border-block-end: 1px solid var(--border-subtle);
-    background-color: var(--bg-surface);
     background-color: var(--bg-card);
     color: var(--text-main);
 }
@@ -326,4 +325,87 @@ p {
     &::backdrop {
         background-color: var(--bg-backdrop);
     }
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: var(--brand);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    min-height: 44px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+
+    &:hover {
+        background-color: var(--brand-hover);
+    }
+}
+
+.book-cover-wrap {
+    position: relative;
+    isolation: isolate;
+    width: fit-content;
+}
+
+.book-detail .card-cover {
+    width: 200px;
+}
+
+.book-author {
+    color: var(--text-muted);
+}
+
+.book-price {
+    color: var(--brand);
+    font-weight: 700;
+}
+
+.book-cover-wrap .badge {
+    position: absolute;
+    inset-block-start: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 1;
+}
+
+section>h2 {
+    &::after {
+        content: "";
+        display: block;
+        width: 2.5rem;
+        height: 3px;
+        margin-block-start: 0.35rem;
+        background-color: var(--brand);
+        border-radius: 9999px;
+    }
+}
+
+.badge--featured::before {
+    content: "";
+    display: inline-block;
+    width: 0.45rem;
+    height: 0.45rem;
+    margin-inline-end: 0.4rem;
+    border-radius: 50%;
+    background-color: currentColor;
+}
+
+.book-synopsis>p:first-of-type::first-letter {
+    font-family: var(--font-display);
+    font-size: 2.75rem;
+    font-weight: 700;
+    line-height: 0.9;
+    float: left;
+    margin-inline-end: 0.5rem;
+    color: var(--brand);
+}
+
+.book-specs li::marker {
+    color: var(--brand);
+    font-weight: 700;
+}
+
+::selection {
+    background-color: var(--color-primary-100);
+    color: var(--text-main);
 }
