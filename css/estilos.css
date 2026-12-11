@@ -199,7 +199,7 @@ nav[aria-label="Secciones de la app"] {
 .card-cover {
     width: 100%;
     aspect-ratio: 2 / 3;
-    object-fit: cover;
+    object-fit: fill;
     object-position: center top;
     background-color: var(--color-neutral-100);
 }
@@ -230,7 +230,7 @@ article:has(.badge:not(:empty)) {
 
 button[aria-label] {
     background-color: transparent;
-    color: var(--text-main);
+    color: var(--brand);
     border: none;
     padding: 0.5rem;
     border-radius: var(--radius-md);
@@ -268,6 +268,7 @@ article.card {
 
     .card-author {
         color: var(--text-muted);
+        font-size: var(--text-sm);
     }
 
     .card-price {
@@ -309,6 +310,7 @@ p {
     box-shadow: var(--shadow-lg);
 
     &::backdrop {
+        /*--bg-backdrop: rgb(15 23 42 / 0.9);*/
         background-color: var(--bg-backdrop);
     }
 }
@@ -345,7 +347,7 @@ p {
 .book-cover-wrap {
     position: relative;
     isolation: isolate;
-    width: fit-content;
+    /*width: fit-content;*/
 }
 
 .book-detail .card-cover {
@@ -401,6 +403,7 @@ section>h2 {
 }
 
 .book-specs li::marker {
+    /*content: "— ";*/
     color: var(--brand);
     font-weight: 700;
 }
